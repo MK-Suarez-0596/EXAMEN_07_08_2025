@@ -1,0 +1,25 @@
+{
+  "name": "examen_07_08_2025",
+  "version": "1.0.0",
+  "description": "Exam for the class of Programation_II",
+  "keywords": [
+    "Exam",
+    "Text",
+    "API"
+  ],
+  "license": "ISC",
+  "author": "Mark_Suarez",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "\t",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
+  }
+}
